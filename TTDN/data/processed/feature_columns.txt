@@ -1,0 +1,17 @@
+age_years
+gender
+height
+weight
+ap_hi
+ap_lo
+cholesterol
+gluc
+smoke
+alco
+active
+bmi
+pulse_pressure
+bp_category_idx
+age_group_idx
+bmi_category_idx
+risk_score

@@ -1,0 +1,19 @@
+========================================
+MODEL EVALUATION METRICS
+========================================
+
+Accuracy: 0.7315
+Precision: 0.7347
+Recall: 0.7315
+F1-Score: 0.7302
+ROC-AUC: 0.7985
+PR-AUC: 0.7762
+
+========================================
+CONFUSION MATRIX
+========================================
+
+True Negatives (TN):  5,408
+False Positives (FP): 1,376
+False Negatives (FN): 2,217
+True Positives (TP):  4,379
